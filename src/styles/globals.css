@@ -1,0 +1,72 @@
+/* The font import MUST be the very first line */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Tailwind directives come AFTER the import */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* This defines all your theme's colors and variables */
+@layer base {
+  :root {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 0%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 0%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 90.2%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 50.2%;
+    --secondary-foreground: 0 0% 90.2%;
+    --muted: 0 0% 50.2%;
+    --muted-foreground: 0 0% 90.2%;
+    --accent: 0 0% 50.2%;
+    --accent-foreground: 0 0% 90.2%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 63.9%;
+    --radius: 0.5rem;
+
+    /* Custom Chart Colors from your Figma file */
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+  }
+
+  .dark {
+    /* These are the same as :root because your design is dark-mode-only */
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 0%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 0%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 90.2%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 50.2%;
+    --secondary-foreground: 0 0% 90.2%;
+    --muted: 0 0% 50.2%;
+    --muted-foreground: 0 0% 90.2%;
+    --accent: 0 0% 50.2%;
+    --accent-foreground: 0 0% 90.2%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 63.9%;
+  }
+}
+
+/* This applies the base styles to your app */
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+}
